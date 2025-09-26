@@ -1,0 +1,146 @@
+2025-09-26 12:54:23,543 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 12:54:23,564 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fde679657b0>
+2025-09-26 12:54:23,564 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 12:54:23,565 - ERROR - compile_jac: hello.jac: line 2:0 - unparsed:hello.jac:0:0: - mismatched input 'with' expecting {<EOF>, 'version', 'type', 'graph', 'node', 'import', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 12:54:23,565 - ERROR - register: hello.jac: Code not registered
+2025-09-26 12:55:26,501 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 12:55:26,545 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fad961e5450>
+2025-09-26 12:55:26,545 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 12:55:26,545 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 12:55:26,545 - ERROR - register: hello.jac: Code not registered
+2025-09-26 12:56:38,206 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 12:56:38,256 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f54838a1540>
+2025-09-26 12:56:38,256 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 12:56:38,256 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 12:56:38,256 - ERROR - register: hello.jac: Code not registered
+2025-09-26 12:57:41,920 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 12:57:41,997 - ERROR - spawn_architype: hello.jac: Unable to spawn walker architype init!
+2025-09-26 12:57:41,997 - ERROR - run_architype: hello.jac: Unable to spawn architype ['init', 'walker']!
+2025-09-26 12:58:12,650 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 12:58:12,669 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f99c450d750>
+2025-09-26 12:58:12,669 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 12:58:12,669 - ERROR - compile_jac: hello.jac: line 1:0 - unparsed:hello.jac:0:0: - mismatched input 'with' expecting {<EOF>, 'version', 'type', 'graph', 'node', 'import', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 12:58:12,669 - ERROR - register: hello.jac: Code not registered
+2025-09-26 12:59:38,398 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 12:59:38,442 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f20e5d3d600>
+2025-09-26 12:59:38,442 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 12:59:38,442 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 12:59:38,442 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:00:50,141 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:00:50,184 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f2e15c2d3f0>
+2025-09-26 13:00:50,185 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:00:50,185 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:00:50,185 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:01:48,372 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:01:48,465 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fd75c1617b0>
+2025-09-26 13:01:48,465 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:01:48,465 - ERROR - compile_jac: hello.jac: line 3:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:01:48,465 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:03:05,038 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:03:05,098 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fc0f4759540>
+2025-09-26 13:03:05,098 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:03:05,099 - ERROR - compile_jac: hello.jac: line 3:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:03:05,099 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:08:51,450 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:08:51,480 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f4f240a5570>
+2025-09-26 13:08:51,480 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:08:51,480 - ERROR - compile_jac: hello.jac: line 1:0 - unparsed:hello.jac:0:0: - mismatched input 'def' expecting {<EOF>, 'version', 'type', 'graph', 'node', 'import', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 13:08:51,480 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:10:28,872 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:10:28,942 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fb81a6652d0>
+2025-09-26 13:10:28,942 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:10:28,942 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:10:28,942 - ERROR - compile_jac: hello.jac: line 4:16 - unparsed:hello.jac:0:0: - no viable alternative at input '{deflovejac'
+2025-09-26 13:10:28,943 - ERROR - compile_jac: hello.jac: line 4:25 - unparsed:hello.jac:0:0: - missing ';' at ':'
+2025-09-26 13:10:28,943 - ERROR - compile_jac: hello.jac: line 5:23 - unparsed:hello.jac:0:0: - no viable alternative at input 'return"I love Jac!"'
+2025-09-26 13:10:28,943 - ERROR - compile_jac: hello.jac: line 6:12 - unparsed:hello.jac:0:0: - missing ';' at 'msg'
+2025-09-26 13:10:28,943 - ERROR - compile_jac: hello.jac: line 7:8 - unparsed:hello.jac:0:0: - missing ';' at '}'
+2025-09-26 13:10:28,943 - ERROR - compile_jac: hello.jac: line 10:0 - unparsed:hello.jac:0:0: - extraneous input '}' expecting {<EOF>, 'type', 'graph', 'node', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 13:10:28,943 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:11:11,539 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:11:11,553 - ERROR - interface_error: Internal Exception: [Errno 2] No such file or directory: 'myfile.jac'
+2025-09-26 13:11:53,923 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:12:47,143 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:12:47,241 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fe4b841d720>
+2025-09-26 13:12:47,242 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:12:47,242 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:12:47,242 - ERROR - compile_jac: hello.jac: line 4:16 - unparsed:hello.jac:0:0: - no viable alternative at input '{deflovejac'
+2025-09-26 13:12:47,242 - ERROR - compile_jac: hello.jac: line 4:25 - unparsed:hello.jac:0:0: - missing ';' at ':'
+2025-09-26 13:12:47,242 - ERROR - compile_jac: hello.jac: line 5:23 - unparsed:hello.jac:0:0: - no viable alternative at input 'return"I love Jac!"'
+2025-09-26 13:12:47,242 - ERROR - compile_jac: hello.jac: line 6:12 - unparsed:hello.jac:0:0: - missing ';' at 'msg'
+2025-09-26 13:12:47,243 - ERROR - compile_jac: hello.jac: line 7:8 - unparsed:hello.jac:0:0: - missing ';' at '}'
+2025-09-26 13:12:47,243 - ERROR - compile_jac: hello.jac: line 10:0 - unparsed:hello.jac:0:0: - extraneous input '}' expecting {<EOF>, 'type', 'graph', 'node', 'edge', 'walker', 'async', 'test', 'global'}
+2025-09-26 13:12:47,243 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:13:41,568 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:14:07,378 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:14:07,447 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f4aa2b0d990>
+2025-09-26 13:14:07,448 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:14:07,448 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:14:07,448 - ERROR - compile_jac: hello.jac: line 5:4 - unparsed:hello.jac:0:0: - extraneous input 'has' expecting {'-->', '<--', '<-', '<-->', 'str', 'int', 'float', 'list', 'dict', 'bool', 'type', 'node', 'ignore', 'take', 'spawn', 'with', ':', '::', NODE_DBL_COLON, '{', '}', 'edge', 'sync', 'assert', 'if', 'for', 'while', 'continue', 'break', 'disengage', 'yield', 'skip', 'report', 'destroy', 'try', '&', NOT, 'global', '+', '-', '*', '(', '[', FLOAT, STRING, BOOL, INT, 'null', NAME}
+2025-09-26 13:14:07,448 - ERROR - compile_jac: hello.jac: line 12:13 - unparsed:hello.jac:0:0: - extraneous input '->' expecting {'-->', '<--', '<-', '<-->', 'str', 'int', 'float', 'list', 'dict', 'bool', 'type', 'node', 'spawn', ':', '::', NODE_DBL_COLON, '{', 'edge', 'sync', '&', NOT, 'global', '+', '-', '*', '(', '[', FLOAT, STRING, BOOL, INT, 'null', NAME}
+2025-09-26 13:14:07,448 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:14:47,222 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:14:47,283 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f85041a17b0>
+2025-09-26 13:14:47,283 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:14:47,283 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:14:47,283 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:17:45,704 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:20:30,616 - ERROR - start: Skipping RedisService due to initialization failure!
+ConnectionError: Error 111 connecting to localhost:6379. Connection refused.
+2025-09-26 13:20:30,661 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f256198d420>
+2025-09-26 13:20:30,661 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:20:30,661 - ERROR - compile_jac: hello.jac: line 2:8 - unparsed:hello.jac:0:0: - no viable alternative at input 'canentry'
+2025-09-26 13:20:30,661 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:23:50,022 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fe6b24ed420>
+2025-09-26 13:23:50,022 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:23:50,022 - ERROR - compile_jac: hello.jac: line 2:12 - unparsed:hello.jac:0:0: - mismatched input ':' expecting {';', ','}
+2025-09-26 13:23:50,022 - ERROR - compile_jac: hello.jac: line 4:4 - unparsed:hello.jac:0:0: - extraneous input 'can' expecting {'-->', '<--', '<-', '<-->', 'str', 'int', 'float', 'list', 'dict', 'bool', 'type', 'node', 'ignore', 'take', 'spawn', 'with', ':', '::', NODE_DBL_COLON, '{', '}', 'edge', 'sync', 'assert', 'if', 'for', 'while', 'continue', 'break', 'disengage', 'yield', 'skip', 'report', 'destroy', 'try', '&', NOT, 'global', '+', '-', '*', '(', '[', FLOAT, STRING, BOOL, INT, 'null', NAME}
+2025-09-26 13:23:50,023 - ERROR - compile_jac: hello.jac: line 4:16 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:23:50,023 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:25:17,266 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fe7ab0679d0>
+2025-09-26 13:25:17,266 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:25:17,267 - ERROR - compile_jac: hello.jac: line 2:13 - unparsed:hello.jac:0:0: - extraneous input 'str' expecting {';', ','}
+2025-09-26 13:25:17,267 - ERROR - compile_jac: hello.jac: line 4:13 - unparsed:hello.jac:0:0: - no viable alternative at input 'cangreet('
+2025-09-26 13:25:17,267 - ERROR - compile_jac: hello.jac: line 4:16 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:25:17,267 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:26:15,546 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7faa2fb9d420>
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: line 4:13 - unparsed:hello.jac:0:0: - extraneous input 'str' expecting {';', ','}
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: line 7:13 - unparsed:hello.jac:0:0: - no viable alternative at input 'cangreet('
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: line 7:16 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: line 14:13 - unparsed:hello.jac:0:0: - extraneous input 'str' expecting {';', ','}
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: line 19:12 - unparsed:hello.jac:0:0: - no viable alternative at input 'canmain('
+2025-09-26 13:26:15,546 - ERROR - compile_jac: hello.jac: line 19:15 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:26:15,546 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:26:59,584 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7f63161f9600>
+2025-09-26 13:26:59,584 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:26:59,584 - ERROR - compile_jac: hello.jac: line 4:13 - unparsed:hello.jac:0:0: - no viable alternative at input 'cangreet('
+2025-09-26 13:26:59,584 - ERROR - compile_jac: hello.jac: line 4:16 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:26:59,584 - ERROR - compile_jac: hello.jac: line 10:12 - unparsed:hello.jac:0:0: - no viable alternative at input 'canmain('
+2025-09-26 13:26:59,584 - ERROR - compile_jac: hello.jac: line 10:15 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:26:59,585 - ERROR - register: hello.jac: Code not registered
+2025-09-26 13:27:53,201 - ERROR - jac_code_to_ast: Parse errors encountered - <jaseci.jac.ir.ast_builder.JacAstBuilder object at 0x7fd7d6249600>
+2025-09-26 13:27:53,201 - ERROR - compile_jac: hello.jac: Invalid syntax in Jac code!
+2025-09-26 13:27:53,201 - ERROR - compile_jac: hello.jac: line 4:13 - unparsed:hello.jac:0:0: - no viable alternative at input 'cangreet('
+2025-09-26 13:27:53,201 - ERROR - compile_jac: hello.jac: line 4:16 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:27:53,202 - ERROR - compile_jac: hello.jac: line 10:12 - unparsed:hello.jac:0:0: - no viable alternative at input 'canmain('
+2025-09-26 13:27:53,202 - ERROR - compile_jac: hello.jac: line 10:15 - unparsed:hello.jac:0:0: - missing ';' at '{'
+2025-09-26 13:27:53,202 - ERROR - register: hello.jac: Code not registered
